@@ -1,8 +1,8 @@
 # Le Quotidien ÉPI — state
 
 ## Last issue
-- Number: 20
-- Date: 2026-11-28 (Saturday; published around 6 h 20)
+- Number: 21
+- Date: 2026-11-29 (Sunday; published around 6 h 20)
 
 ## Who holds which post (checked 2026-11-10; re-check when a name matters)
 - Quebec: Parti québécois minority government since the 5 October 2026 election (PQ 59 of 127, PLQ 40, PCQ 19, QS 9, CAQ 0). Premier Paul St-Pierre Plamondon, cabinet sworn in 21 October.
@@ -11,6 +11,14 @@
 - Ontario: Colleges and Universities: Nolan Quinn.
 
 ## Stories used (last 7 editions)
+
+### 2026-11-29 (No. 21; Sunday, 5 stories, 1 in English)
+- LEAD [droit] Bill 21 declaratory judgment 4–3 divides jurists (Lampron, Rousseau) (Radio-Canada 29 Nov) — https://ici.radio-canada.ca/article/info/2303825/cour-supreme-loi-21-clause-derogatoire-quebec
+- FEATURED [immca, EN] TR share "5.5 % or less" end 2027; 6.7 % July 2026 (Globe 27 Nov) — https://www.theglobeandmail.com/business/article-ottawa-temporary-residents-target-diab-november-27/
+- FEATURED [provinces] Université de Sudbury still without OSAP; lost over half of first cohort (Radio-Canada 27 Nov) — https://ici.radio-canada.ca/article/info/2303547/acces-rafeo-universite-sudbury-gouvernement-ontario-deputes
+- FEATURED [superieur] 27 Nov protest dispersed, 2 arrests (Radio-Canada 28 Nov) — https://ici.radio-canada.ca/article/info/2303750/affrontements-policiers-manifestants-centre-ville-montreal
+- [droit] PSPP asks Kinew to retract (Radio-Canada 28 Nov) — https://ici.radio-canada.ca/article/info/2303768/pspp-wab-kinew-loi-21
+- Quote: Gélinas. Number: 6,7 %.
 
 ### 2026-11-28 (No. 20; Saturday, 5 stories, 2 in English)
 - LEAD [droit] SCC upholds Bill 21 except for MNAs; 4/7 judges: courts may issue declarations despite s. 33; 532 pages (La Presse 27 Nov; Canadian Lawyer) — https://www.lapresse.ca/actualites/politique/2026-11-27/loi-sur-la-laicite-de-l-etat-du-quebec/la-cour-supreme-confirme-la-validite-de-la-loi-21.php
@@ -204,7 +212,7 @@
 - 1 March 2027: proposed TFW changes (15 % cap) if provinces agree. Early 2027: États généraux sur l'éducation; Ontario's new approval process for private colleges.
 
 ## Notes for next run
-- 29 Nov run: Bill 21 reactions continue (opponents ask Ottawa to intervene: Le Devoir 27 Nov, not yet read); Globe 27 Nov 'Number of temporary residents set to exceed federal target by end of 2027' (URL not found). National Assembly opens 1 Dec. (28 Nov: SCC ruling and Glendon reported.) Global News 26 Nov 'Ontario was warned about career college with skyrocketing OSAP growth, letter shows' (URL not found). (27 Nov done.) Not read: Radio-Canada 25 Nov « Apprendre le français pour rester au Canada »; Courrier international on French nationals in Quebec. (26 Nov: Commons motion result reported.) Earlier: Supreme Court Bill 21 on 27 Nov (report it in the 28 Nov edition); next Gazette no 48 on 2 Dec (2648-F.pdf). Not read: arabcanadanews 'PGWPs jump to 286,000 over 9 months' (find primary). (25 Nov: Gazette 47 checked.) Earlier: Commons vote on Conservative PR motion this week; Supreme Court Bill 21 on 27 Nov. Unverified: Immigration.ca claim that IRCC plans a 13 % staffing cut (no primary source found). CP24 article pages return a generic page with curl; use Global News copies of CP stories. (24 Nov: CRUES result reported — ultimatum 1 Feb / strike 15 Feb.) The Koala News and The Varsity now block curl (challenge / 403). Supreme Court Bill 21 ruling Fri 27 Nov. Next Gazette no 47 on 25 Nov.
+- 30 Nov run (Monday): National Assembly opens 1 Dec 14 h; Gazette no 48 on 2 Dec. Not read: Le Parisien 28 Nov on 17 Quebec universities recruiting in Paris (URL not found). Earlier: Bill 21 reactions continue (opponents ask Ottawa to intervene: Le Devoir 27 Nov, not yet read); Globe 27 Nov 'Number of temporary residents set to exceed federal target by end of 2027' (URL not found). National Assembly opens 1 Dec. (28 Nov: SCC ruling and Glendon reported.) Global News 26 Nov 'Ontario was warned about career college with skyrocketing OSAP growth, letter shows' (URL not found). (27 Nov done.) Not read: Radio-Canada 25 Nov « Apprendre le français pour rester au Canada »; Courrier international on French nationals in Quebec. (26 Nov: Commons motion result reported.) Earlier: Supreme Court Bill 21 on 27 Nov (report it in the 28 Nov edition); next Gazette no 48 on 2 Dec (2648-F.pdf). Not read: arabcanadanews 'PGWPs jump to 286,000 over 9 months' (find primary). (25 Nov: Gazette 47 checked.) Earlier: Commons vote on Conservative PR motion this week; Supreme Court Bill 21 on 27 Nov. Unverified: Immigration.ca claim that IRCC plans a 13 % staffing cut (no primary source found). CP24 article pages return a generic page with curl; use Global News copies of CP stories. (24 Nov: CRUES result reported — ultimatum 1 Feb / strike 15 Feb.) The Koala News and The Varsity now block curl (challenge / 403). Supreme Court Bill 21 ruling Fri 27 Nov. Next Gazette no 47 on 25 Nov.
 - (23 Nov note) Quebec immigration plan now promised « avant les Fêtes » (CBC 21 Nov), not end of November. Toronto Star/Welland Tribune 21 Nov on CCO's letter about OSAP red flags: URL not found.
 - (22 Nov note) Radio-Canada ARTICLES ARE READABLE WITH CURL --http1.1 (art.py does this); list new URLs from https://ici.radio-canada.ca/info/{politique,societe,economie} with curl --http1.1 and grep /article/info/; site search is JS-only. Le Devoir chroniques/Idées/some education pieces return no body with curl. FlamboroughToday (Village Media) returns a Cloudflare challenge. Supreme Court Bill 21 ruling 27 Nov 9 h 45. (21 Nov note follows:) report the CRUES vote (Saturday 21 Nov) on an unlimited general strike; WebFetch was unavailable on 20 Nov (Radio-Canada not read; owner asked for no subagents). National Post articles are paywalled. Earlier: watch CRUES assembly 21 Nov; Quebec multi-year immigration plan (end Nov). Le Devoir Idées pages sometimes return no body text with curl (19 Nov 'L'université, voilà l'ennemi'). Journal Métro has AI-written ('Agent IA') pieces; prefer another source when possible.
 - Next Gazette is no 47 (25 Nov, 2647-F.pdf). Not found: The Record (Waterloo) 17 Nov 'Why international students are choosing Germany over Canada' (URL not found). (18 Nov: Gazette no 46 checked, nothing on private education.) Toronto Star 17 Nov on approved career-college students still unfunded: URL not found. Watch whether the religious-symbols ban covers private schools. (17 Nov done: Ontario bill reported.) The Trillium returns 403. ccrweb.ca's levels release is last year's (do not reuse). Carney–PSPP met 15 Nov (reported in No. 8); next meeting in Quebec City in December.
