@@ -1,0 +1,485 @@
+{
+ "date": "2026-11-30",
+ "date_long": "lundi 30 novembre 2026",
+ "issue": 22,
+ "generated_at": "06 h 20",
+ "quote": {
+  "text": "Il s’agit donc d’une décision d’urgence qui cherche à répondre à la question : qu’est-ce qu’on fait en attendant ?",
+  "speaker": "Patrick Taillon",
+  "context": "professeur de droit constitutionnel à l’Université Laval",
+  "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+ },
+ "number": {
+  "value": "8 %",
+  "text": "Part des revenus de droits des étudiants internationaux de premier cycle que UBC propose de consacrer à l’aide financière dès 2027-2028, contre 7,5 %.",
+  "url": "https://ubyssey.ca/news/university-to-increase-financial-assistance-by-7-million/"
+ },
+ "agenda": [
+  {
+   "date": "30 nov.",
+   "text": "Cour d’appel : décision d’urgence sur le serment au roi",
+   "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+  },
+  {
+   "date": "1er déc.",
+   "text": "Rentrée parlementaire à Québec, 14 h; les travaux se terminent le 11 décembre",
+   "url": "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/2646-F.pdf"
+  },
+  {
+   "date": "7-8 déc.",
+   "text": "Conseil de la fédération à Toronto; St-Pierre Plamondon veut y soulever la disposition de dérogation",
+   "url": "https://www.lapresse.ca/actualites/politique/2026-11-27/decision-de-la-cour-supreme-sur-la-loi-21/une-bonne-nouvelle-et-un-recul-important-dit-st-pierre-plamondon.php"
+  },
+  {
+   "date": "Avant les Fêtes",
+   "text": "Plan d’immigration du gouvernement du Québec",
+   "url": "https://www.cbc.ca/news/canada/montreal/peq-program-application-windows-government-immigration-9.7424661"
+  },
+  {
+   "date": "21-22 janv.",
+   "text": "Collège LaSalle : audience sur les pénalités de 30 millions; protection contre les créanciers jusqu’au 29 janvier",
+   "url": "https://www.cbc.ca/news/canada/montreal/montreal-lasalle-college-creditor-protection-9.7418130"
+  },
+  {
+   "date": "1er févr.",
+   "text": "Échéance de l’ultimatum de la CRUES; grève générale illimitée possible le 15 février",
+   "url": "https://www.lapresse.ca/actualites/education/2026-11-23/ultimatum-d-un-regroupement-etudiant/sans-changements-reels-une-greve-generale-etudiante-le-15-fevrier.php"
+  }
+ ],
+ "stories": [
+  {
+   "id": "serment-roi-cour-appel-decision",
+   "section": "droit",
+   "lead": true,
+   "brief": "Serment au roi : la Cour d’appel décide aujourd’hui si les élus pourront siéger sans prêter serment, à la veille de la rentrée parlementaire",
+   "kicker": "Québec",
+   "suptitle": "Serment au roi",
+   "title": "Serment au roi : la Cour d’appel tranche aujourd’hui, à la veille de la rentrée",
+   "standfirst": "La Cour supérieure a suspendu le 23 novembre la loi qui dispense les députés du serment au roi. La juge Lori Renée Weitzman décide ce lundi s’il faut lever l’exécution provisoire de ce jugement; l’Assemblée doit reprendre ses travaux mardi.",
+   "body": [
+    "La Cour d’appel du Québec rend ce lundi son jugement sur l’obligation des élus de prêter serment au roi, alors que l’Assemblée nationale doit reprendre ses travaux le 1er décembre, rapporte La Presse. Le 23 novembre, le juge Ian Demers, de la Cour supérieure, a donné raison au constitutionnaliste Lawrence David et suspendu les effets de la loi 4, adoptée à l’unanimité en 2022 pour ne conserver que le serment envers le peuple québécois, rappelle Radio-Canada. La ministre de la Justice, Marie-Claude Sarrazin, a fait appel le lendemain.",
+    "La décision ne tranche pas le fond. La juge Lori Renée Weitzman doit déterminer s’il y a lieu de mettre fin à l’exécution provisoire du jugement de première instance et si l’appel est recevable. « Il s’agit donc d’une décision d’urgence qui cherche à répondre à la question : qu’est-ce qu’on fait en attendant ? », explique le professeur Patrick Taillon, pour qui la Cour supérieure mettra au moins un an à se prononcer sur la validité de la loi 4. Si l’appel est entendu, l’audience aurait lieu le 11 janvier, selon Radio-Canada.",
+    "Lawrence David soutient que les lois adoptées par des députés n’ayant pas prêté serment au roi pourraient être contestées. L’ancien député fédéral René Arseneault, dont le projet de loi C-347 pour rendre ce serment facultatif à Ottawa a été rejeté en 2024, juge que cet exercice disparaîtra. Mark Carney n’a pas commenté."
+   ],
+   "why": "Si les élus ne peuvent siéger, le calendrier législatif du gouvernement, dont la refonte de la Charte de la langue française et le plan d’immigration, est retardé; et les lois adoptées pourraient être exposées à des contestations.",
+   "facts": [
+    "Loi 4 (2022) suspendue par la Cour supérieure le 23 novembre",
+    "Décision de la Cour d’appel le 30 novembre; ne tranche pas le fond",
+    "Rentrée parlementaire prévue le 1er décembre",
+    "Audience d’appel possible le 11 janvier"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "Radio-Canada",
+    "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee",
+    "date": "30 novembre 2026"
+   },
+   "extra_sources": [
+    {
+     "name": "La Presse",
+     "url": "https://www.lapresse.ca/actualites/2026-11-30/ce-qu-on-suit-ce-lundi/serment-du-roi-pib-canadien-de-montreal.php"
+    }
+   ]
+  },
+  {
+   "id": "tyndale-etudiante-rafeo",
+   "section": "provinces",
+   "featured": true,
+   "lang": "en",
+   "brief": "OSAP pause: a paramedic and mother of five at Tyndale University loses about $21,000 in aid",
+   "kicker": "Ontario",
+   "suptitle": "OSAP freeze",
+   "title": "\"We've done nothing wrong\": mother of five loses OSAP at a private Christian university",
+   "standfirst": "Taylor Haynes, a fourth-year psychology student at not-for-profit Tyndale University, had about $21,000 in grants and loans paused for the fall, with no information about 2027.",
+   "body": [
+    "\"I think as students, we've done nothing wrong, and yet we're being punished anyway,\" said Taylor Haynes, a paramedic and single mother of five studying psychology at Tyndale University, CTV News reports. About $21,000 in OSAP grants and loans was paused for the fall semester, and she has received no information about 2027.",
+    "Tyndale is a provincially legislated, private, not-for-profit Christian university, but it is covered by the province-wide pause triggered by suspected misuse at some career colleges. Haynes chose it partly because most courses were offered online. The ministry says that at one college, more than half of thousands of aid applications came from a single IP address."
+   ],
+   "why": "Online delivery, the feature Ontario is now excluding from aid, is also what makes study possible for some adult learners: a trade-off any rule on distance programs at private colleges must weigh.",
+   "facts": [
+    "About $21,000 in aid paused for the fall",
+    "Tyndale: private, not-for-profit, provincially legislated",
+    "No information yet for 2027"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "CTV News",
+    "url": "https://www.ctvnews.ca/toronto/article/weve-done-nothing-wrong-mother-of-five-loses-osap-amid-pause-on-loans-for-private-colleges/",
+    "date": "29 novembre 2026"
+   }
+  },
+  {
+   "id": "ubc-aide-etudiants-internationaux",
+   "section": "etudiants",
+   "featured": true,
+   "lang": "en",
+   "brief": "UBC proposes its biggest boost to international student aid since 2011, alongside tuition increases",
+   "kicker": "Vancouver",
+   "suptitle": "International tuition",
+   "title": "UBC proposes more aid, and higher tuition, for international students",
+   "standfirst": "The share of international undergraduate revenue set aside for aid would rise from 7.5 to 8 per cent in 2027-28, about $2.8 million a year, as international enrolment falls.",
+   "body": [
+    "UBC has proposed raising the share of international undergraduate tuition revenue reserved for student financial aid from 7.5 to 8 per cent starting in 2027-28, the largest increase since 2011, The Ubyssey reports. The student paper estimates it would add about $2.8 million a year to a pool of about $42.4 million, alongside proposed tuition increases for domestic and international students.",
+    "The 2026-27 budget projected 10,301 full-time equivalent international undergraduates, down from the previous forecast after several years of lower-than-expected first-year intake. UBC cites \"rising global competition and price sensitivity\" and notes it has the third-highest international undergraduate tuition among peer Canadian universities."
+   ],
+   "why": "Universities are turning tuition revenue into discounts to hold international enrolment; a funding reform in Quebec that redistributes those revenues would limit that tool.",
+   "facts": [
+    "Aid share: 7.5 % to 8 % of international undergraduate revenue",
+    "About +$2.8 million a year (Ubyssey estimate)",
+    "10,301 FTE international undergraduates projected in 2026-27"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "The Ubyssey",
+    "url": "https://ubyssey.ca/news/university-to-increase-financial-assistance-by-7-million/",
+    "date": "30 novembre 2026"
+   }
+  },
+  {
+   "id": "noms-immigrants-discrimination",
+   "section": "immca",
+   "featured": true,
+   "brief": "Intégration : des immigrants changent de prénom pour éviter la discrimination; les CV à nom asiatique reçoivent 28 % moins de rappels",
+   "kicker": "Canada",
+   "suptitle": "Intégration",
+   "title": "Le nom, premier obstacle à l’intégration de bien des immigrants",
+   "standfirst": "Pour s’intégrer, de nombreux nouveaux arrivants adoptent un prénom anglophone au travail. Une étude menée à Montréal, Toronto et Vancouver a montré que les CV portant un nom asiatique reçoivent 28 % moins de rappels.",
+   "body": [
+    "Arrivé de Hong Kong en 2019, Wai Ching Mak se fait appeler Warren au travail; Onome Ako, d’origine nigériane, a publié un livre jeunesse sur la pression à modifier son nom, rapporte Radio-Canada. Selon l’anthropologue Karen Pennesi (Université Western), beaucoup gardent leur nom d’origine en privé et utilisent un prénom anglophone en public.",
+    "Une étude de testage menée en 2011 à Montréal, Toronto et Vancouver par l’économiste Philip Oreopoulos a révélé que les CV de candidats portant un nom asiatique reçoivent 28 % moins de rappels que ceux portant un nom anglo-canadien."
+   ],
+   "why": "La discrimination à l’embauche pèse sur la rétention des diplômés étrangers, un enjeu pour les établissements qui les forment.",
+   "facts": [
+    "28 % moins de rappels pour les CV à nom asiatique (Oreopoulos, 2011)"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "Radio-Canada",
+    "url": "https://ici.radio-canada.ca/article/info/2303867/integration-immigration-identite-discrimination",
+    "date": "29 novembre 2026"
+   }
+  },
+  {
+   "id": "arseneault-serment-facultatif",
+   "section": "droit",
+   "brief": "Serment au roi : l’ex-député René Arseneault, auteur d’un projet de loi pour le rendre facultatif, prédit sa disparition",
+   "kicker": "Ottawa",
+   "suptitle": "Serment au roi",
+   "title": "Un ex-député fédéral prédit la fin du serment au roi",
+   "standfirst": "René Arseneault, dont le projet de loi C-347 a été rejeté en 2024 malgré l’appui de 38 libéraux et 17 conservateurs, juge que ce n’est « qu’une question de temps ».",
+   "body": [
+    "L’ancien député libéral de Madawaska-Restigouche René Arseneault estime que le serment au roi disparaîtra, rapporte Radio-Canada. Son projet de loi C-347, qui aurait permis aux députés fédéraux de prêter serment au Canada et à sa Constitution plutôt qu’à la monarchie, a été rejeté en deuxième lecture en 2024 malgré l’appui du Bloc, du NPD, de 38 libéraux, dont l’actuelle ministre Lena Metlege Diab, et de 17 conservateurs.",
+    "Le professeur Lawrence David, qui a fait suspendre la loi québécoise, estime que le fédéral aurait dû saisir la Cour suprême dès 2022. Le premier ministre Mark Carney n’a pas commenté."
+   ],
+   "why": "Le débat dépasse le Québec et pourrait s’inviter à Ottawa, où le gouvernement Carney garde le silence.",
+   "facts": [
+    "C-347 rejeté en deuxième lecture en 2024",
+    "Appuis : Bloc, NPD, 38 libéraux, 17 conservateurs"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "Radio-Canada",
+    "url": "https://ici.radio-canada.ca/article/info/2303921/serment-roi-rene-arseneault",
+    "date": "30 novembre 2026"
+   }
+  }
+ ],
+ "dossiers": [
+  {
+   "id": "college-lasalle-dette",
+   "section": "colleges",
+   "title": "Collège LaSalle : sous la protection de la LACC, audience sur les pénalités les 21 et 22 janvier",
+   "status": "nochange",
+   "update": "Rien de neuf. La protection contre les créanciers court jusqu’au 29 janvier 2027; audience sur les pénalités les 21 et 22 janvier.",
+   "background": [
+    "Le Collège LaSalle, établissement privé subventionné du centre-ville de Montréal qui compte quelque 3 000 étudiants et 420 employés, doit près de 48 millions de dollars au gouvernement du Québec. La somme vient de deux sources : des pénalités de près de 30 millions pour avoir dépassé son contingent d’étudiants dans les programmes en anglais (716 étudiants de trop en 2023-2024, soit 8 781 740 $, puis 1 066 en 2024-2025, soit 21 113 864 $), et 17,9 millions de subventions versées en trop en 2025-2026.",
+    "Les contingents découlent de la Loi 14 (projet de loi 96), adoptée au printemps 2022. Le Collège soutient qu’ils ont été appliqués « sans période de transition ni droits acquis » et qu’il lui était impossible de les respecter, notamment parce que des étudiants étrangers avaient déjà été admis. Il dit s’y conformer depuis 2025-2026. Québec répond que le Collège est le seul établissement privé subventionné à ne pas avoir respecté la loi.",
+    "À vérifier : la date de l’appel de Québec, le contenu de l’audience de janvier et la position du nouveau gouvernement. L’issue de la date du 24 septembre n’a jamais été rapportée; on sait maintenant que le Collège était alors sous la protection de la LACC."
+   ],
+   "timeline": [
+    {
+     "date": "Printemps 2022",
+     "text": "Adoption de la Loi 14 (projet de loi 96), qui plafonne les inscriptions dans les programmes collégiaux en anglais.",
+     "url": "https://www.lapresse.ca/actualites/education/2026-08-24/dette-de-48-millions-de-dollars/le-college-lasalle-obtient-un-sursis.php"
+    },
+    {
+     "date": "12 juill. 2025",
+     "text": "Le Collège demande à la Cour supérieure d’annuler une amende de 30 millions. La ministre Pascale Déry défend la décision.",
+     "url": "https://www.lapresse.ca/actualites/2025-07-12/non-respect-des-quotas-linguistiques/le-college-lasalle-conteste-une-amende-de-30-millions.php"
+    },
+    {
+     "date": "Fin juin 2026",
+     "text": "Québec gèle les subventions versées au Collège.",
+     "url": "https://www.lapresse.ca/actualites/education/2026-09-03/malgre-ses-dettes-envers-le-gouvernement/le-college-lasalle-pourra-rouvrir-des-ce-vendredi.php"
+    },
+    {
+     "date": "24 août 2026",
+     "text": "Rentrée suspendue. Un juge accorde dix jours aux parties pour s’entendre; la dette totale est chiffrée à 47,8 millions.",
+     "url": "https://www.lapresse.ca/actualites/education/2026-08-24/dette-de-48-millions-de-dollars/le-college-lasalle-obtient-un-sursis.php"
+    },
+    {
+     "date": "24 août 2026",
+     "text": "Le Collège se place sous la protection de la Loi sur les arrangements avec les créanciers des compagnies (LACC).",
+     "url": "https://www.ctvnews.ca/montreal/article/lasalle-colleges-creditor-protection-extended-as-30m-quebec-penalty-hearing-set-for-january/"
+    },
+    {
+     "date": "3 sept. 2026",
+     "text": "Le juge Martin Castonguay ordonne à Québec de reprendre le versement des subventions pour 2026-2027, « sans aucune retenue »; les cours reprennent le lendemain. La question de la dette reste entière.",
+     "url": "https://www.lapresse.ca/actualites/education/2026-09-03/malgre-ses-dettes-envers-le-gouvernement/le-college-lasalle-pourra-rouvrir-des-ce-vendredi.php"
+    },
+    {
+     "date": "24 sept. 2026",
+     "text": "Date fixée pour le retour devant le tribunal avec une « solution pérenne ». Issue non trouvée.",
+     "url": "https://www.lapresse.ca/actualites/education/2026-09-03/malgre-ses-dettes-envers-le-gouvernement/le-college-lasalle-pourra-rouvrir-des-ce-vendredi.php"
+    },
+    {
+     "date": "10 nov. 2026",
+     "text": "Protection prolongée jusqu’à la fin de janvier; audience sur les pénalités fixée aux 21 et 22 janvier; responsabilité possible des administrateurs fixée à 1,5 M$. Québec a obtenu la permission d’en appeler de l’ordonnance du 3 septembre.",
+     "url": "https://www.ctvnews.ca/montreal/article/lasalle-colleges-creditor-protection-extended-as-30m-quebec-penalty-hearing-set-for-january/"
+    },
+    {
+     "date": "11 nov. 2026",
+     "text": "Le porte-parole du Collège précise que la protection court jusqu’au 29 janvier 2027; les étudiants préparent la session d’hiver.",
+     "url": "https://www.cbc.ca/news/canada/montreal/montreal-lasalle-college-creditor-protection-9.7418130"
+    }
+   ]
+  },
+  {
+   "id": "permis-colleges-superieurs",
+   "section": "colleges",
+   "title": "Permis non renouvelés : deux collèges privés en sursis devant le Tribunal administratif",
+   "status": "nochange",
+   "update": "Rien de neuf. Aucune décision sur le fond du Tribunal administratif du Québec n’a été rapportée; les deux collèges enseignent toujours à la faveur de la suspension du 28 juillet.",
+   "background": [
+    "En juillet 2026, le ministère de l’Éducation a refusé de renouveler les permis du Collège supérieur de Montréal (582 étudiants) et du Collège supérieur de Sherbrooke (296 étudiants), deux établissements privés dirigés par Noureddine Hajibi qui accueillent ensemble 878 étudiants étrangers. Le ministère a dit avoir agi « dans le respect de la Loi sur l’enseignement privé », après analyse « au regard des exigences applicables », sans préciser ses motifs.",
+    "Les collèges contestent la décision, qu’ils disent fondée sur des « motifs inexacts ». Le 28 juillet, le Tribunal administratif du Québec a suspendu les effets du refus, ce qui leur a permis de rouvrir.",
+    "À vérifier : la date de l’audience sur le fond et la décision du Tribunal, ainsi que la position du ministre de l’Éducation nationale, Joël Arseneau, de qui relève maintenant le dossier."
+   ],
+   "timeline": [
+    {
+     "date": "10 juill. 2026",
+     "text": "Le Collège supérieur de Montréal avise ses étudiants qu’il suspend ses activités « jusqu’à nouvel ordre ».",
+     "url": "https://www.lapresse.ca/actualites/education/2026-07-13/fermeture-de-deux-colleges-prives/pres-de-900-etudiants-etrangers-dans-l-incertitude.php"
+    },
+    {
+     "date": "13 juill. 2026",
+     "text": "Le ministère confirme le non-renouvellement des deux permis. Environ 150 personnes manifestent devant le collège montréalais.",
+     "url": "https://www.lapresse.ca/actualites/education/2026-07-13/fermeture-de-deux-colleges-prives/pres-de-900-etudiants-etrangers-dans-l-incertitude.php"
+    },
+    {
+     "date": "28 juill. 2026",
+     "text": "Le Tribunal administratif du Québec suspend les effets du refus; les deux collèges reprennent leurs activités.",
+     "url": "https://www.lapresse.ca/actualites/education/2026-07-28/permis-non-renouveles/le-tribunal-administratif-suspend-la-decision-de-quebec-et-permet-a-deux-colleges-prives-de-rouvrir.php"
+    }
+   ],
+   "image": {
+    "url": "https://mobile-img.lpcdn.ca/v2/924x/r3996/7bca07756da33b27bd46be7271a68d13.jpg",
+    "credit": "LA PRESSE"
+   }
+  },
+  {
+   "id": "plafonds-etudiants-etrangers",
+   "section": "etudiants",
+   "title": "Étudiants étrangers : les plafonds et leurs effets",
+   "status": "nochange",
+   "update": "La ministre Lefebvre veut réformer le financement universitaire pour mieux répartir les droits des étudiants étrangers : McGill a touché 955 M$ en cinq ans, l’UQAM environ 65 M$. Le deuxième volet du décret québécois commence le 17 décembre.",
+   "background": [
+    "Deux paliers plafonnent les étudiants étrangers. Ottawa limite le nombre de permis d’études. Québec, qui s’est donné par loi le pouvoir de limiter les demandes par établissement, attribue depuis février 2025 un quota de certificats d’acceptation du Québec (CAQ) à chaque établissement : 124 760 certificats en 2025, contre 156 647 attribués en 2024.",
+    "La baisse a été concentrée dans les collèges et établissements privés, en particulier dans les attestations d’études collégiales (AEC), que la ministre de l’époque, Pascale Déry, accusait de servir de « voies rapides » vers la résidence permanente. Le décret désignait le Collège Ellis, le Collège Universel, le Collège LaSalle et l’Institut Teccart comme les établissements privés accueillant, et de loin, le plus d’étudiants étrangers.",
+    "Le décret en vigueur, publié le 17 décembre 2025, fixe les maximums par établissement sur deux périodes d’un an : du 17 décembre 2025 au 16 décembre 2026, puis du 17 décembre 2026 au 16 décembre 2027. Il maintient le DEC, les AEC protégées et l’université à un niveau semblable à 2024, réduit de 75 % les AEC non protégées et de 35 % la formation professionnelle privée, et exempte les renouvellements. À surveiller : la planification pluriannuelle de l’immigration que le gouvernement péquiste promet pour la fin de novembre. Il s’est engagé à réduire de moitié l’immigration temporaire en quatre ans, sans avoir dit ce que cela signifie pour ces plafonds."
+   ],
+   "timeline": [
+    {
+     "date": "26 févr. 2025",
+     "text": "Québec impose un quota de CAQ à chaque établissement : 124 760 certificats en 2025, contre 156 647 en 2024. Les collèges privés et les AEC sont les plus touchés.",
+     "url": "https://www.lapresse.ca/actualites/education/2025-02-26/etudiants-etrangers/quebec-impose-un-plafond-aux-etablissements.php"
+    },
+    {
+     "date": "17 déc. 2025",
+     "text": "Nouveau décret québécois : plafonds par établissement pour deux périodes d’un an, jusqu’au 16 décembre 2027. Les AEC non protégées sont réduites de 75 %, la formation professionnelle privée de 35 %.",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/entree-vigueur-gestion-demandes-a-recevoir-programme-etudiants-etrangers-deux-prochaines-annees-67762"
+    },
+    {
+     "date": "5 nov. 2026",
+     "text": "Budget fédéral : 150 000 nouveaux étudiants étrangers par année de 2027 à 2029; les arrivées ont chuté de 71 % depuis 2024.",
+     "url": "https://www.ledevoir.com/actualites/immigration/1022801/seuils-immigration-ottawa-restent-meme-niveau"
+    },
+    {
+     "date": "6 nov. 2026",
+     "text": "Le Bureau canadien de l’éducation internationale dit que le pays est « loin » d’atteindre la cible fédérale; un peu moins de 700 000 étudiants étrangers à la fin de 2025.",
+     "url": "https://thepienews.com/canada-extends-150000-international-student-arrivals-target-to-2029/"
+    },
+    {
+     "date": "10 nov. 2026",
+     "text": "L’UQ rapporte une baisse de 50 % des nouvelles inscriptions internationales en deux ans; dans les cégeps du SRAM, les demandes passent de 11 274 à 2 337.",
+     "url": "https://www.lapresse.ca/actualites/education/2026-11-10/discours-devant-la-ccmm/les-etudiants-internationaux-ne-sont-pas-des-immigrants-lance-le-president-de-l-uq.php"
+    },
+    {
+     "date": "11 nov. 2026",
+     "text": "Universités de l’Atlantique : −18 % d’étudiants étrangers en un an, près de −48 % depuis janvier 2024; les approbations ont chuté d’au moins 59 % dans la région.",
+     "url": "https://theconversation.com/canadas-international-student-cap-hit-atlantic-universities-hard-heres-why-it-matters-295649"
+    },
+    {
+     "date": "11 nov. 2026",
+     "text": "Un peu plus de 65 000 nouvelles arrivées de janvier à août (BCEI); certains analystes prévoient moins de 90 000 nouveaux permis en 2026.",
+     "url": "https://monitor.icef.com/2026/11/canada-announces-targets-for-new-international-student-arrivals-through-2029/"
+    },
+    {
+     "date": "20 nov. 2026",
+     "text": "Lefebvre annonce une réforme du financement des universités; McGill 955 M$ contre 65 M$ pour l’UQAM en droits d’étudiants internationaux sur cinq ans.",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-20/menace-d-une-greve-generale-illimitee/elsie-lefebvre-demande-un-peu-de-patience-aux-etudiants.php"
+    }
+   ],
+   "image": {
+    "url": "https://mobile-img.lpcdn.ca/v2/924x/r3996/acdc50799fe232fcbdb0d902587da532.jpg",
+    "credit": "LA PRESSE"
+   }
+  },
+  {
+   "id": "plan-immigration-quebec",
+   "section": "immqc",
+   "title": "Immigration : le premier plan du gouvernement péquiste",
+   "status": "nochange",
+   "update": "La ministre fédérale Diab n’a pu nommer les cibles de Québec en comité et n’a pas rencontré la ministre Gentilcore. Ottawa sélectionne seul 61 % des 304 130 titulaires de permis de mobilité internationale au Québec. Plan québécois attendu avant les Fêtes.",
+   "background": [
+    "Le Parti québécois, élu minoritaire le 5 octobre 2026 avec 59 sièges sur 127, a promis de ramener l’immigration permanente de 45 000 à 35 000 admissions par année et de réduire de moitié le nombre d’immigrants temporaires, d’environ 500 000 à 250 000 ou 300 000, en quatre ans.",
+    "Catherine Gentilcore, vice-première ministre et ministre de l’Immigration et de l’Intégration, a dit le soir de son assermentation qu’elle serait surprise que les seuils bougent. Elle a promis de clarifier « le plus rapidement possible » la situation des personnes déjà sur le territoire et de celles visées par le Programme de l’expérience québécoise (PEQ), auquel Québec avait mis fin en 2025 avant de le réactiver à l’été 2026 pour deux ans.",
+    "Les employeurs des régions demandent de ne pas renvoyer les travailleurs déjà en poste : « Cessez d’expulser ceux qui travaillent déjà chez nous », a lancé le PDG de Canam, Marc Dutil."
+   ],
+   "timeline": [
+    {
+     "date": "5 oct. 2026",
+     "text": "Élection générale : gouvernement minoritaire du Parti québécois (59 sièges), devant le PLQ (40), le PCQ (19) et QS (9).",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294952/conseil-ministres-parti-quebecois-assermentation"
+    },
+    {
+     "date": "21 oct. 2026",
+     "text": "Assermentation du Conseil des ministres. Catherine Gentilcore hérite de l’Immigration et promet une planification pluriannuelle « à la fin du mois de novembre ».",
+     "url": "https://www.ledevoir.com/politique/quebec/1018703/ministre-chargee-acceder-independance-premiere"
+    },
+    {
+     "date": "22 oct. 2026",
+     "text": "Le PDG de Canam demande une intervention immédiate pour les travailleurs temporaires; la ministre dit que ces situations seront « prioritaires ».",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295203/immigration-gouvernement-quebec-dutil-reaction"
+    },
+    {
+     "date": "28 oct. 2026",
+     "text": "Décret 1414-2026 : le ministère devient le ministère de l’Immigration et de l’Intégration et reçoit l’application de la Loi sur l’intégration à la nation québécoise.",
+     "url": "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/2645-F.pdf"
+    },
+    {
+     "date": "4 nov. 2026",
+     "text": "Québec réclame à Ottawa environ 690 millions pour l’accueil des demandeurs d’asile en 2024.",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298350/budget-canada-2026-quebec-demandeur-asile"
+    },
+    {
+     "date": "5 nov. 2026",
+     "text": "Le budget fédéral maintient ses cibles jusqu’en 2029 et n’accorde pas le remboursement demandé.",
+     "url": "https://www.ledevoir.com/actualites/immigration/1022801/seuils-immigration-ottawa-restent-meme-niveau"
+    },
+    {
+     "date": "7 nov. 2026",
+     "text": "Faux CSQ : une ex-coordonnatrice du PEQ est accusée; la ministre se dit « très choquée ».",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299137/fraude-immigration-quebec-gentilcore"
+    },
+    {
+     "date": "9 nov. 2026",
+     "text": "Ottawa offre aux provinces de porter de 10 % à 15 % le plafond de travailleurs temporaires à bas salaire à compter du 1er mars 2027.",
+     "url": "https://www.ledevoir.com/politique/canada/1023551/ottawa-assouplit-certaines-regles-relatives-travailleurs-etrangers-temporaires"
+    },
+    {
+     "date": "10 nov. 2026",
+     "text": "La ministre Gentilcore dénonce des « seuils insoutenables » à Ottawa; le premier ministre soulèvera la question avec Mark Carney au Cambodge.",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-10/le-fil-politique/revivez-la-journee-du-10-novembre.php"
+    },
+    {
+     "date": "11 nov. 2026",
+     "text": "Gentilcore promet son plan « dans les prochaines semaines »; The Globe and Mail arrive au même total de 662 000 résidents permanents.",
+     "url": "https://www.journaldesherbrooke.com/2026/11/11/immigration-gentilcore-demande-des-comptes-a-ottawa/"
+    },
+    {
+     "date": "12 nov. 2026",
+     "text": "Analyse de Radio-Canada : 662 000 résidents permanents prévus en 2027; 143 000 admissions requises pour maintenir le poids démographique du Québec, selon Pierre Fortin.",
+     "url": "https://ici.radio-canada.ca/article/info/2300019/ottawa-seme-confusion-sur-immigration"
+    },
+    {
+     "date": "12 nov. 2026",
+     "text": "Le PLQ annonce son opposition à la réduction des temporaires (−200 000 à −250 000); Gentilcore maintient 35 000.",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-12/caucus-du-plq/charles-milliard-rejette-la-surenchere-identitaire-du-gouvernement.php"
+    },
+    {
+     "date": "12 nov. 2026",
+     "text": "IRCC fixe au 31 mars 2027 l’échéance des nominations provinciales supplémentaires (jusqu’à 100 000), réservées aux travailleurs hors Québec selon CIC News.",
+     "url": "https://www.cicnews.com/2026/11/ottawa-gives-provinces-139-days-to-nominate-tens-of-thousands-more-workers-for-permanent-residence-1182451.html"
+    },
+    {
+     "date": "14 nov. 2026",
+     "text": "PSPP se dit « assez optimiste » avant de rencontrer Carney; l’immigration figure parmi les sujets à discuter.",
+     "url": "https://www.ledevoir.com/politique/quebec/1025057/pays-francophonie-parlent-independance-quebec-coulisses-dit-pspp"
+    },
+    {
+     "date": "15 nov. 2026",
+     "text": "Rencontre de 45 minutes à Phnom Penh; immigration abordée, entente sur l’itinérance, rencontre à Québec en décembre.",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-15/la-presse-au-cambodge/la-glace-est-brisee-entre-carney-et-st-pierre-plamondon.php"
+    },
+    {
+     "date": "17 nov. 2026",
+     "text": "Legault appuie publiquement la cible péquiste de 200 000 à 250 000 résidents temporaires.",
+     "url": "https://www.ledevoir.com/politique/quebec/1025822/legault-appelle-partis-appuyer-parti-quebecois-immigration"
+    },
+    {
+     "date": "21 nov. 2026",
+     "text": "PEQ fermé depuis le 31 octobre, aucune date de réouverture; plan d’immigration promis avant les Fêtes.",
+     "url": "https://www.cbc.ca/news/canada/montreal/peq-program-application-windows-government-immigration-9.7424661"
+    },
+    {
+     "date": "23 nov. 2026",
+     "text": "Motion conservatrice aux Communes pour rejeter la hausse des résidents permanents; vote attendu dans la semaine.",
+     "url": "https://www.ledevoir.com/politique/canada/1027088/conservateurs-reclament-vote-cibles-federales-immigration-permanente"
+    },
+    {
+     "date": "24 nov. 2026",
+     "text": "Diab aux Communes : les 200 000 admissions ponctuelles sont un « maximum et non des cibles ».",
+     "url": "https://www.ledevoir.com/politique/canada/1027529/ottawa-assure-plan-residents-permanents-est-limite-200-000-admissions"
+    },
+    {
+     "date": "25 nov. 2026",
+     "text": "Motion conservatrice battue aux Communes; le Bloc l’a appuyée.",
+     "url": "https://www.noovo.info/nouvelles/politique/article/la-motion-visant-a-rejeter-le-plan-2027-2029-du-federal-en-immigration-est-rejetee/"
+    },
+    {
+     "date": "26 nov. 2026",
+     "text": "Diab, en comité, ne peut nommer les cibles du Québec; 61 % des permis PMI au Québec relèvent exclusivement d’Ottawa.",
+     "url": "https://www.ledevoir.com/politique/canada/1028225/ministre-federale-immigration-ignore-cibles-quebec"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Serment au roi : la Cour d’appel tranche aujourd’hui, à la veille de la rentrée",
+   "outlet": "Radio-Canada",
+   "url": "https://ici.radio-canada.ca/article/info/2303912/serment-roi-decision-cour-appel-assemblee"
+  },
+  {
+   "title": "\"We've done nothing wrong\": mother of five loses OSAP at a private Christian university",
+   "outlet": "CTV News",
+   "url": "https://www.ctvnews.ca/toronto/article/weve-done-nothing-wrong-mother-of-five-loses-osap-amid-pause-on-loans-for-private-colleges/"
+  },
+  {
+   "title": "UBC proposes more aid, and higher tuition, for international students",
+   "outlet": "The Ubyssey",
+   "url": "https://ubyssey.ca/news/university-to-increase-financial-assistance-by-7-million/"
+  },
+  {
+   "title": "Le nom, premier obstacle à l’intégration de bien des immigrants",
+   "outlet": "Radio-Canada",
+   "url": "https://ici.radio-canada.ca/article/info/2303867/integration-immigration-identite-discrimination"
+  },
+  {
+   "title": "Un ex-député fédéral prédit la fin du serment au roi",
+   "outlet": "Radio-Canada",
+   "url": "https://ici.radio-canada.ca/article/info/2303921/serment-roi-rene-arseneault"
+  }
+ ]
+}
