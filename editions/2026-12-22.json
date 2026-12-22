@@ -1,0 +1,555 @@
+{
+ "date": "2026-12-22",
+ "date_long": "mardi 22 décembre 2026",
+ "issue": 44,
+ "generated_at": "06 h 25",
+ "quote": {
+  "text": "Closing files through refusals is not exactly meaningful progress.",
+  "speaker": "Baher Abdulhai",
+  "context": "professeur à l’Université de Toronto, PSSAR",
+  "url": "https://pressprogress.ca/palestinian-graduate-students-are-still-not-getting-into-canada-despite-federal-government-making-them-a-priority/"
+ },
+ "number": {
+  "value": "76 %",
+  "text": "Taux de réussite à l’épreuve ministérielle d’écriture de 5e secondaire en 2026, contre 70,9 % en 2025.",
+  "url": "https://www.lapresse.ca/actualites/education/2026-12-22/examen-d-ecriture-du-ministere/des-profs-peinent-a-s-expliquer-la-hausse-du-taux-de-reussite.php"
+ },
+ "agenda": [
+  {
+   "date": "31 déc.",
+   "text": "Renvoi prévu de la famille d’une étudiante du collège Dawson (sursis demandé)",
+   "url": "https://www.ledevoir.com/actualites/1032227/etudiante-dawson-va-etre-expulsee-avant-avoir-obtenu-diplome"
+  },
+  {
+   "date": "21-22 janv.",
+   "text": "Collège LaSalle : audience sur les pénalités de 30 millions; protection contre les créanciers jusqu’au 29 janvier",
+   "url": "https://www.cbc.ca/news/canada/montreal/montreal-lasalle-college-creditor-protection-9.7418130"
+  },
+  {
+   "date": "29 janv.",
+   "text": "Appel à la grève de la FECQ et de l’UEQ",
+   "url": "https://www.lapresse.ca/actualites/chroniques/2026-12-21/cegeps-sous-pression.php"
+  },
+  {
+   "date": "1er févr.",
+   "text": "Échéance de l’ultimatum de la CRUES; grève générale illimitée possible le 15 février",
+   "url": "https://www.lapresse.ca/actualites/education/2026-11-23/ultimatum-d-un-regroupement-etudiant/sans-changements-reels-une-greve-generale-etudiante-le-15-fevrier.php"
+  },
+  {
+   "date": "2 févr.",
+   "text": "Dépôt du plan d’immigration 2027 du Québec",
+   "url": "https://www.ledevoir.com/politique/quebec/1031678/il-y-aura-pas-phase-deux-peq-annonce-ministre-gentilcore"
+  },
+  {
+   "date": "1er juin 2027",
+   "text": "Échéance de la dérogation actuelle; le projet de loi 4 la reconduirait pour cinq ans",
+   "url": "https://www.ledevoir.com/politique/quebec/1031684/quebec-propose-deroger-nouveau-chartes-proteger-lois-francais"
+  }
+ ],
+ "stories": [
+  {
+   "id": "etudiants-gaza-permis",
+   "section": "etudiants",
+   "lead": true,
+   "lang": "en",
+   "brief": "Of 129 Gaza graduate students tracked by PSSAR, 24 have given up on Canada; in Cairo, 13 refused and 4 approved",
+   "kicker": "Ottawa",
+   "suptitle": "Study permits",
+   "title": "Palestinian graduate students still not getting into Canada despite \"priority\" pledge",
+   "standfirst": "Advocates say students interviewed by IRCC were refused on \"spurious\" Hamas-related allegations; many accepted to STEM graduate programs have moved to Europe.",
+   "body": [
+    "Palestinian Students and Scholars At Risk (PSSAR) is tracking more than 100 graduate students from Gaza awaiting Canadian study permits, PressProgress reports. Of 129 students on its list, 24 withdrew from their programs and moved to Spain, the U.K., Italy, France, Hungary or Belgium.",
+    "Only students in Cairo have been interviewed: of 37 waiting there, 13 have been refused and four approved. The government had told the Commons the minister \"directed the department to prioritize processing\" of these applications.",
+    "\"Closing files through refusals is not exactly meaningful progress,\" said University of Toronto professor Baher Abdulhai, a founding board member of PSSAR."
+   ],
+   "why": "Universities admitted these students and held places for them; the outcome shows the limits of ministerial priority in permit processing.",
+   "facts": [
+    "129 students tracked; 24 withdrew",
+    "Cairo: 13 refused, 4 approved"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "PressProgress",
+    "url": "https://pressprogress.ca/palestinian-graduate-students-are-still-not-getting-into-canada-despite-federal-government-making-them-a-priority/",
+    "date": "21 décembre 2026"
+   }
+  },
+  {
+   "id": "epreuve-ecriture-hausse",
+   "section": "ecoles",
+   "featured": true,
+   "brief": "Épreuve d’écriture de 5e secondaire : réussite de 70,9 % à 76 %; des enseignants s’interrogent (IA, Antidote)",
+   "kicker": "Québec",
+   "suptitle": "Épreuves ministérielles",
+   "title": "Examen d’écriture : des profs peinent à expliquer la hausse du taux de réussite",
+   "standfirst": "La hausse est de 5,7 points au public et de 3 points au privé, alors que la réussite baisse dans la plupart des autres matières.",
+   "body": [
+    "Le taux de réussite à l’épreuve ministérielle d’écriture de cinquième secondaire est passé de 70,9 % à 76 % entre 2025 et 2026 (+5,7 points au public, +3 points au privé), rapporte La Presse. Dans la majorité des autres disciplines, les élèves ont été moins nombreux à réussir.",
+    "Des enseignantes évoquent l’IA, qui permettrait de prédire la question d’examen à partir des activités préparatoires, et un usage élargi du logiciel Antidote pendant l’épreuve. « Ces chiffres, c’est n’importe quoi », dit l’une d’elles."
+   ],
+   "why": "Les résultats aux épreuves servent à comparer les écoles privées et publiques; leur fiabilité est mise en doute.",
+   "facts": [
+    "Réussite : 70,9 % → 76 %",
+    "Privé : +3 points; public : +5,7 points"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "La Presse",
+    "url": "https://www.lapresse.ca/actualites/education/2026-12-22/examen-d-ecriture-du-ministere/des-profs-peinent-a-s-expliquer-la-hausse-du-taux-de-reussite.php",
+    "date": "22 décembre 2026"
+   }
+  },
+  {
+   "id": "bellenger-privilege-ordinaire",
+   "section": "immqc",
+   "featured": true,
+   "brief": "Idées : les personnes racisées font face à une « injonction à l’extraordinaire » pour accéder aux postes de décision",
+   "kicker": "Opinion",
+   "suptitle": "Intégration",
+   "title": "« Le privilège de pouvoir être ordinaire »",
+   "standfirst": "Stéphanie Bellenger rappelle les études sur la discrimination à l’embauche au Québec.",
+   "body": [
+    "Dans Le Devoir, Stéphanie Bellenger rappelle qu’en 2012, une étude de Paul Eid pour la CDPDJ montrait qu’à qualifications égales, un CV au nom franco-québécois avait au moins 60 % plus de chances de mener à une entrevue qu’un CV au nom à consonance africaine, arabe ou latino-américaine.",
+    "En novembre, la CDPDJ révélait que les minorités visibles représentaient 13,6 % des effectifs des organismes publics étudiés, mais 5,1 % des cadres supérieurs. « Le privilège de pouvoir être ordinaire n’est pas accordé équitablement à tous », écrit-elle."
+   ],
+   "why": "L’intégration en emploi des diplômés immigrants est au cœur du débat sur la capacité d’accueil.",
+   "facts": [
+    "CV franco-québécois : ≥ 60 % plus de chances d’entrevue (2012)",
+    "Minorités visibles : 13,6 % des effectifs, 5,1 % des cadres supérieurs"
+   ],
+   "opinion": true,
+   "source": {
+    "name": "Le Devoir",
+    "url": "https://www.ledevoir.com/opinion/idees/1033760/privilege-pouvoir-etre-ordinaire",
+    "date": "21 décembre 2026"
+   }
+  },
+  {
+   "id": "c3-presence-physique",
+   "section": "immca",
+   "featured": true,
+   "lang": "en",
+   "brief": "Bill C-3: parents born abroad must show 1,095 days in Canada before the birth to pass on citizenship",
+   "kicker": "IRCC",
+   "suptitle": "Citizenship",
+   "title": "Bill C-3's 1,095-day rule is still widely misunderstood",
+   "standfirst": "Each parent's time in Canada is counted separately, and only days before the child's birth count.",
+   "body": [
+    "For children born abroad on or after Dec. 15, 2025, a Canadian parent who was also born abroad can pass on citizenship only after at least 1,095 days of physical presence in Canada before the birth, CIC News explains.",
+    "IRCC counts each parent's days separately, and time spent in Canada after the birth does not count for that child."
+   ],
+   "why": "Former international students who became citizens may be affected when their children are born abroad.",
+   "facts": [
+    "1,095 days before birth",
+    "Parents' days not combined"
+   ],
+   "opinion": false,
+   "source": {
+    "name": "CIC News",
+    "url": "https://www.cicnews.com/2026/12/what-families-get-wrong-the-biggest-misconceptions-about-bill-c-3s-physical-presence-requirement-1283702.html",
+    "date": "21 décembre 2026"
+   }
+  },
+  {
+   "id": "c39-etat-de-droit-batonnier",
+   "section": "droit",
+   "brief": "Le bâtonnier du Québec et des cosignataires jugent que la loi issue de C-39 affaiblit l’État de droit",
+   "kicker": "Opinion",
+   "suptitle": "Projet de loi C-39",
+   "title": "« À vouloir aller trop vite, le Canada se met à risque »",
+   "standfirst": "Me Marcel-Olivier Nadeau et ses cosignataires prédisent des contestations qui allongeraient les délais que la loi veut réduire.",
+   "body": [
+    "Dans une lettre à La Presse, le bâtonnier du Québec, Me Marcel-Olivier Nadeau, et ses cosignataires affirment que la Loi concernant certaines mesures visant à renforcer l’économie, issue de C-39 et sanctionnée la semaine dernière, maintient ou élargit des voies d’exception en environnement et compromet l’obligation de consulter les peuples autochtones.",
+    "« Si une exception devient permanente, elle devient la règle tout simplement », écrivent-ils, prévoyant des contestations qui provoqueraient « de nouveaux délais »."
+   ],
+   "why": "C-39 est l’un des dossiers de friction entre Québec et Ottawa, après l’échec du front commun au Conseil de la fédération.",
+   "facts": [
+    "C-39 sanctionné en décembre"
+   ],
+   "opinion": true,
+   "source": {
+    "name": "La Presse",
+    "url": "https://www.lapresse.ca/dialogue/lettres-d-opinion/2026-12-21/loi-concernant-certaines-mesures-visant-a-renforcer-l-economie/a-vouloir-aller-trop-vite-le-canada-se-met-a-risque.php",
+    "date": "21 décembre 2026"
+   }
+  }
+ ],
+ "dossiers": [
+  {
+   "id": "college-lasalle-dette",
+   "section": "colleges",
+   "title": "Collège LaSalle : sous la protection de la LACC, audience sur les pénalités les 21 et 22 janvier",
+   "status": "nochange",
+   "update": "Rien de neuf. La protection contre les créanciers court jusqu’au 29 janvier 2027; audience sur les pénalités les 21 et 22 janvier.",
+   "background": [
+    "Le Collège LaSalle, établissement privé subventionné du centre-ville de Montréal qui compte quelque 3 000 étudiants et 420 employés, doit près de 48 millions de dollars au gouvernement du Québec. La somme vient de deux sources : des pénalités de près de 30 millions pour avoir dépassé son contingent d’étudiants dans les programmes en anglais (716 étudiants de trop en 2023-2024, soit 8 781 740 $, puis 1 066 en 2024-2025, soit 21 113 864 $), et 17,9 millions de subventions versées en trop en 2025-2026.",
+    "Les contingents découlent de la Loi 14 (projet de loi 96), adoptée au printemps 2022. Le Collège soutient qu’ils ont été appliqués « sans période de transition ni droits acquis » et qu’il lui était impossible de les respecter, notamment parce que des étudiants étrangers avaient déjà été admis. Il dit s’y conformer depuis 2025-2026. Québec répond que le Collège est le seul établissement privé subventionné à ne pas avoir respecté la loi.",
+    "À vérifier : la date de l’appel de Québec, le contenu de l’audience de janvier et la position du nouveau gouvernement. L’issue de la date du 24 septembre n’a jamais été rapportée; on sait maintenant que le Collège était alors sous la protection de la LACC."
+   ],
+   "timeline": [
+    {
+     "date": "Printemps 2022",
+     "text": "Adoption de la Loi 14 (projet de loi 96), qui plafonne les inscriptions dans les programmes collégiaux en anglais.",
+     "url": "https://www.lapresse.ca/actualites/education/2026-08-24/dette-de-48-millions-de-dollars/le-college-lasalle-obtient-un-sursis.php"
+    },
+    {
+     "date": "12 juill. 2025",
+     "text": "Le Collège demande à la Cour supérieure d’annuler une amende de 30 millions. La ministre Pascale Déry défend la décision.",
+     "url": "https://www.lapresse.ca/actualites/2025-07-12/non-respect-des-quotas-linguistiques/le-college-lasalle-conteste-une-amende-de-30-millions.php"
+    },
+    {
+     "date": "Fin juin 2026",
+     "text": "Québec gèle les subventions versées au Collège.",
+     "url": "https://www.lapresse.ca/actualites/education/2026-09-03/malgre-ses-dettes-envers-le-gouvernement/le-college-lasalle-pourra-rouvrir-des-ce-vendredi.php"
+    },
+    {
+     "date": "24 août 2026",
+     "text": "Rentrée suspendue. Un juge accorde dix jours aux parties pour s’entendre; la dette totale est chiffrée à 47,8 millions.",
+     "url": "https://www.lapresse.ca/actualites/education/2026-08-24/dette-de-48-millions-de-dollars/le-college-lasalle-obtient-un-sursis.php"
+    },
+    {
+     "date": "24 août 2026",
+     "text": "Le Collège se place sous la protection de la Loi sur les arrangements avec les créanciers des compagnies (LACC).",
+     "url": "https://www.ctvnews.ca/montreal/article/lasalle-colleges-creditor-protection-extended-as-30m-quebec-penalty-hearing-set-for-january/"
+    },
+    {
+     "date": "3 sept. 2026",
+     "text": "Le juge Martin Castonguay ordonne à Québec de reprendre le versement des subventions pour 2026-2027, « sans aucune retenue »; les cours reprennent le lendemain. La question de la dette reste entière.",
+     "url": "https://www.lapresse.ca/actualites/education/2026-09-03/malgre-ses-dettes-envers-le-gouvernement/le-college-lasalle-pourra-rouvrir-des-ce-vendredi.php"
+    },
+    {
+     "date": "24 sept. 2026",
+     "text": "Date fixée pour le retour devant le tribunal avec une « solution pérenne ». Issue non trouvée.",
+     "url": "https://www.lapresse.ca/actualites/education/2026-09-03/malgre-ses-dettes-envers-le-gouvernement/le-college-lasalle-pourra-rouvrir-des-ce-vendredi.php"
+    },
+    {
+     "date": "10 nov. 2026",
+     "text": "Protection prolongée jusqu’à la fin de janvier; audience sur les pénalités fixée aux 21 et 22 janvier; responsabilité possible des administrateurs fixée à 1,5 M$. Québec a obtenu la permission d’en appeler de l’ordonnance du 3 septembre.",
+     "url": "https://www.ctvnews.ca/montreal/article/lasalle-colleges-creditor-protection-extended-as-30m-quebec-penalty-hearing-set-for-january/"
+    },
+    {
+     "date": "11 nov. 2026",
+     "text": "Le porte-parole du Collège précise que la protection court jusqu’au 29 janvier 2027; les étudiants préparent la session d’hiver.",
+     "url": "https://www.cbc.ca/news/canada/montreal/montreal-lasalle-college-creditor-protection-9.7418130"
+    }
+   ]
+  },
+  {
+   "id": "permis-colleges-superieurs",
+   "section": "colleges",
+   "title": "Permis non renouvelés : deux collèges privés en sursis devant le Tribunal administratif",
+   "status": "nochange",
+   "update": "Rien de neuf. Aucune décision sur le fond du Tribunal administratif du Québec n’a été rapportée; les deux collèges enseignent toujours à la faveur de la suspension du 28 juillet.",
+   "background": [
+    "En juillet 2026, le ministère de l’Éducation a refusé de renouveler les permis du Collège supérieur de Montréal (582 étudiants) et du Collège supérieur de Sherbrooke (296 étudiants), deux établissements privés dirigés par Noureddine Hajibi qui accueillent ensemble 878 étudiants étrangers. Le ministère a dit avoir agi « dans le respect de la Loi sur l’enseignement privé », après analyse « au regard des exigences applicables », sans préciser ses motifs.",
+    "Les collèges contestent la décision, qu’ils disent fondée sur des « motifs inexacts ». Le 28 juillet, le Tribunal administratif du Québec a suspendu les effets du refus, ce qui leur a permis de rouvrir.",
+    "À vérifier : la date de l’audience sur le fond et la décision du Tribunal, ainsi que la position du ministre de l’Éducation nationale, Joël Arseneau, de qui relève maintenant le dossier."
+   ],
+   "timeline": [
+    {
+     "date": "10 juill. 2026",
+     "text": "Le Collège supérieur de Montréal avise ses étudiants qu’il suspend ses activités « jusqu’à nouvel ordre ».",
+     "url": "https://www.lapresse.ca/actualites/education/2026-07-13/fermeture-de-deux-colleges-prives/pres-de-900-etudiants-etrangers-dans-l-incertitude.php"
+    },
+    {
+     "date": "13 juill. 2026",
+     "text": "Le ministère confirme le non-renouvellement des deux permis. Environ 150 personnes manifestent devant le collège montréalais.",
+     "url": "https://www.lapresse.ca/actualites/education/2026-07-13/fermeture-de-deux-colleges-prives/pres-de-900-etudiants-etrangers-dans-l-incertitude.php"
+    },
+    {
+     "date": "28 juill. 2026",
+     "text": "Le Tribunal administratif du Québec suspend les effets du refus; les deux collèges reprennent leurs activités.",
+     "url": "https://www.lapresse.ca/actualites/education/2026-07-28/permis-non-renouveles/le-tribunal-administratif-suspend-la-decision-de-quebec-et-permet-a-deux-colleges-prives-de-rouvrir.php"
+    }
+   ],
+   "image": {
+    "url": "https://mobile-img.lpcdn.ca/v2/924x/r3996/7bca07756da33b27bd46be7271a68d13.jpg",
+    "credit": "LA PRESSE"
+   }
+  },
+  {
+   "id": "plafonds-etudiants-etrangers",
+   "section": "etudiants",
+   "title": "Étudiants étrangers : les plafonds et leurs effets",
+   "status": "nochange",
+   "update": "IRCC confirme un projet pilote de traitement accéléré des permis d’études dans un groupe d’établissements désignés (Inde et autres nationalités); aucune liste ni date.",
+   "background": [
+    "Deux paliers plafonnent les étudiants étrangers. Ottawa limite le nombre de permis d’études. Québec, qui s’est donné par loi le pouvoir de limiter les demandes par établissement, attribue depuis février 2025 un quota de certificats d’acceptation du Québec (CAQ) à chaque établissement : 124 760 certificats en 2025, contre 156 647 attribués en 2024.",
+    "La baisse a été concentrée dans les collèges et établissements privés, en particulier dans les attestations d’études collégiales (AEC), que la ministre de l’époque, Pascale Déry, accusait de servir de « voies rapides » vers la résidence permanente. Le décret désignait le Collège Ellis, le Collège Universel, le Collège LaSalle et l’Institut Teccart comme les établissements privés accueillant, et de loin, le plus d’étudiants étrangers.",
+    "Le décret en vigueur, publié le 17 décembre 2025, fixe les maximums par établissement sur deux périodes d’un an : du 17 décembre 2025 au 16 décembre 2026, puis du 17 décembre 2026 au 16 décembre 2027. Il maintient le DEC, les AEC protégées et l’université à un niveau semblable à 2024, réduit de 75 % les AEC non protégées et de 35 % la formation professionnelle privée, et exempte les renouvellements. À surveiller : la planification pluriannuelle de l’immigration que le gouvernement péquiste promet pour la fin de novembre. Il s’est engagé à réduire de moitié l’immigration temporaire en quatre ans, sans avoir dit ce que cela signifie pour ces plafonds."
+   ],
+   "timeline": [
+    {
+     "date": "26 févr. 2025",
+     "text": "Québec impose un quota de CAQ à chaque établissement : 124 760 certificats en 2025, contre 156 647 en 2024. Les collèges privés et les AEC sont les plus touchés.",
+     "url": "https://www.lapresse.ca/actualites/education/2025-02-26/etudiants-etrangers/quebec-impose-un-plafond-aux-etablissements.php"
+    },
+    {
+     "date": "17 déc. 2025",
+     "text": "Nouveau décret québécois : plafonds par établissement pour deux périodes d’un an, jusqu’au 16 décembre 2027. Les AEC non protégées sont réduites de 75 %, la formation professionnelle privée de 35 %.",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/entree-vigueur-gestion-demandes-a-recevoir-programme-etudiants-etrangers-deux-prochaines-annees-67762"
+    },
+    {
+     "date": "5 nov. 2026",
+     "text": "Budget fédéral : 150 000 nouveaux étudiants étrangers par année de 2027 à 2029; les arrivées ont chuté de 71 % depuis 2024.",
+     "url": "https://www.ledevoir.com/actualites/immigration/1022801/seuils-immigration-ottawa-restent-meme-niveau"
+    },
+    {
+     "date": "6 nov. 2026",
+     "text": "Le Bureau canadien de l’éducation internationale dit que le pays est « loin » d’atteindre la cible fédérale; un peu moins de 700 000 étudiants étrangers à la fin de 2025.",
+     "url": "https://thepienews.com/canada-extends-150000-international-student-arrivals-target-to-2029/"
+    },
+    {
+     "date": "10 nov. 2026",
+     "text": "L’UQ rapporte une baisse de 50 % des nouvelles inscriptions internationales en deux ans; dans les cégeps du SRAM, les demandes passent de 11 274 à 2 337.",
+     "url": "https://www.lapresse.ca/actualites/education/2026-11-10/discours-devant-la-ccmm/les-etudiants-internationaux-ne-sont-pas-des-immigrants-lance-le-president-de-l-uq.php"
+    },
+    {
+     "date": "11 nov. 2026",
+     "text": "Universités de l’Atlantique : −18 % d’étudiants étrangers en un an, près de −48 % depuis janvier 2024; les approbations ont chuté d’au moins 59 % dans la région.",
+     "url": "https://theconversation.com/canadas-international-student-cap-hit-atlantic-universities-hard-heres-why-it-matters-295649"
+    },
+    {
+     "date": "11 nov. 2026",
+     "text": "Un peu plus de 65 000 nouvelles arrivées de janvier à août (BCEI); certains analystes prévoient moins de 90 000 nouveaux permis en 2026.",
+     "url": "https://monitor.icef.com/2026/11/canada-announces-targets-for-new-international-student-arrivals-through-2029/"
+    },
+    {
+     "date": "20 nov. 2026",
+     "text": "Lefebvre annonce une réforme du financement des universités; McGill 955 M$ contre 65 M$ pour l’UQAM en droits d’étudiants internationaux sur cinq ans.",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-20/menace-d-une-greve-generale-illimitee/elsie-lefebvre-demande-un-peu-de-patience-aux-etudiants.php"
+    },
+    {
+     "date": "1er déc. 2026",
+     "text": "IRCC : plafond 2027 inchangé (309 670); Québec 93 069; 403 000 permis prévus.",
+     "url": "https://www.cicnews.com/2026/12/canada-sets-study-permit-cap-for-2027-1283086.html"
+    },
+    {
+     "date": "2 déc. 2026",
+     "text": "Le commissaire à la langue française propose un plafond d’inscriptions dans les universités anglophones.",
+     "url": "https://montrealgazette.com/news/provincial-news/provincial-politics/quebec-language-commissioner-enrolment-caps-mcgill-concordia-bishops/"
+    },
+    {
+     "date": "9 déc. 2026",
+     "text": "StatCan : finances des collèges 2024-2025, baisse record des étudiants internationaux depuis 1999-2000.",
+     "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261209/dq261209c-fra.htm"
+    },
+    {
+     "date": "12 déc. 2026",
+     "text": "Arrangement de mobilité Canada–Inde : visas étudiants simplifiés pour un groupe d’EED.",
+     "url": "https://www.ctvnews.ca/canada/article/canada-india-sign-agreement-to-streamline-visas-what-does-it-mean-for-canadas-immigration-cap/"
+    },
+    {
+     "date": "17 déc. 2026",
+     "text": "IRCC à The PIE : projet pilote, établissements non nommés.",
+     "url": "https://thepienews.com/canada-and-india-sign-mobility-pact-as-modi-backs-branch-campuses/"
+    }
+   ],
+   "image": {
+    "url": "https://mobile-img.lpcdn.ca/v2/924x/r3996/acdc50799fe232fcbdb0d902587da532.jpg",
+    "credit": "LA PRESSE"
+   }
+  },
+  {
+   "id": "plan-immigration-quebec",
+   "section": "immqc",
+   "title": "Immigration : le premier plan du gouvernement péquiste",
+   "status": "nochange",
+   "update": "Mise en demeure de Me Maxime Lapointe contre la ministre Gentilcore pour le report du plan 2027 au 2 février; Le Devoir relève un précédent semblable en 2009.",
+   "background": [
+    "Le Parti québécois, élu minoritaire le 5 octobre 2026 avec 59 sièges sur 127, a promis de ramener l’immigration permanente de 45 000 à 35 000 admissions par année et de réduire de moitié le nombre d’immigrants temporaires, d’environ 500 000 à 250 000 ou 300 000, en quatre ans.",
+    "Catherine Gentilcore, vice-première ministre et ministre de l’Immigration et de l’Intégration, a dit le soir de son assermentation qu’elle serait surprise que les seuils bougent. Elle a promis de clarifier « le plus rapidement possible » la situation des personnes déjà sur le territoire et de celles visées par le Programme de l’expérience québécoise (PEQ), auquel Québec avait mis fin en 2025 avant de le réactiver à l’été 2026 pour deux ans.",
+    "Les employeurs des régions demandent de ne pas renvoyer les travailleurs déjà en poste : « Cessez d’expulser ceux qui travaillent déjà chez nous », a lancé le PDG de Canam, Marc Dutil."
+   ],
+   "timeline": [
+    {
+     "date": "5 oct. 2026",
+     "text": "Élection générale : gouvernement minoritaire du Parti québécois (59 sièges), devant le PLQ (40), le PCQ (19) et QS (9).",
+     "url": "https://ici.radio-canada.ca/nouvelle/2294952/conseil-ministres-parti-quebecois-assermentation"
+    },
+    {
+     "date": "21 oct. 2026",
+     "text": "Assermentation du Conseil des ministres. Catherine Gentilcore hérite de l’Immigration et promet une planification pluriannuelle « à la fin du mois de novembre ».",
+     "url": "https://www.ledevoir.com/politique/quebec/1018703/ministre-chargee-acceder-independance-premiere"
+    },
+    {
+     "date": "22 oct. 2026",
+     "text": "Le PDG de Canam demande une intervention immédiate pour les travailleurs temporaires; la ministre dit que ces situations seront « prioritaires ».",
+     "url": "https://ici.radio-canada.ca/nouvelle/2295203/immigration-gouvernement-quebec-dutil-reaction"
+    },
+    {
+     "date": "28 oct. 2026",
+     "text": "Décret 1414-2026 : le ministère devient le ministère de l’Immigration et de l’Intégration et reçoit l’application de la Loi sur l’intégration à la nation québécoise.",
+     "url": "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/2645-F.pdf"
+    },
+    {
+     "date": "4 nov. 2026",
+     "text": "Québec réclame à Ottawa environ 690 millions pour l’accueil des demandeurs d’asile en 2024.",
+     "url": "https://ici.radio-canada.ca/nouvelle/2298350/budget-canada-2026-quebec-demandeur-asile"
+    },
+    {
+     "date": "5 nov. 2026",
+     "text": "Le budget fédéral maintient ses cibles jusqu’en 2029 et n’accorde pas le remboursement demandé.",
+     "url": "https://www.ledevoir.com/actualites/immigration/1022801/seuils-immigration-ottawa-restent-meme-niveau"
+    },
+    {
+     "date": "7 nov. 2026",
+     "text": "Faux CSQ : une ex-coordonnatrice du PEQ est accusée; la ministre se dit « très choquée ».",
+     "url": "https://ici.radio-canada.ca/nouvelle/2299137/fraude-immigration-quebec-gentilcore"
+    },
+    {
+     "date": "9 nov. 2026",
+     "text": "Ottawa offre aux provinces de porter de 10 % à 15 % le plafond de travailleurs temporaires à bas salaire à compter du 1er mars 2027.",
+     "url": "https://www.ledevoir.com/politique/canada/1023551/ottawa-assouplit-certaines-regles-relatives-travailleurs-etrangers-temporaires"
+    },
+    {
+     "date": "10 nov. 2026",
+     "text": "La ministre Gentilcore dénonce des « seuils insoutenables » à Ottawa; le premier ministre soulèvera la question avec Mark Carney au Cambodge.",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-10/le-fil-politique/revivez-la-journee-du-10-novembre.php"
+    },
+    {
+     "date": "11 nov. 2026",
+     "text": "Gentilcore promet son plan « dans les prochaines semaines »; The Globe and Mail arrive au même total de 662 000 résidents permanents.",
+     "url": "https://www.journaldesherbrooke.com/2026/11/11/immigration-gentilcore-demande-des-comptes-a-ottawa/"
+    },
+    {
+     "date": "12 nov. 2026",
+     "text": "Analyse de Radio-Canada : 662 000 résidents permanents prévus en 2027; 143 000 admissions requises pour maintenir le poids démographique du Québec, selon Pierre Fortin.",
+     "url": "https://ici.radio-canada.ca/article/info/2300019/ottawa-seme-confusion-sur-immigration"
+    },
+    {
+     "date": "12 nov. 2026",
+     "text": "Le PLQ annonce son opposition à la réduction des temporaires (−200 000 à −250 000); Gentilcore maintient 35 000.",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-12/caucus-du-plq/charles-milliard-rejette-la-surenchere-identitaire-du-gouvernement.php"
+    },
+    {
+     "date": "12 nov. 2026",
+     "text": "IRCC fixe au 31 mars 2027 l’échéance des nominations provinciales supplémentaires (jusqu’à 100 000), réservées aux travailleurs hors Québec selon CIC News.",
+     "url": "https://www.cicnews.com/2026/11/ottawa-gives-provinces-139-days-to-nominate-tens-of-thousands-more-workers-for-permanent-residence-1182451.html"
+    },
+    {
+     "date": "14 nov. 2026",
+     "text": "PSPP se dit « assez optimiste » avant de rencontrer Carney; l’immigration figure parmi les sujets à discuter.",
+     "url": "https://www.ledevoir.com/politique/quebec/1025057/pays-francophonie-parlent-independance-quebec-coulisses-dit-pspp"
+    },
+    {
+     "date": "15 nov. 2026",
+     "text": "Rencontre de 45 minutes à Phnom Penh; immigration abordée, entente sur l’itinérance, rencontre à Québec en décembre.",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-11-15/la-presse-au-cambodge/la-glace-est-brisee-entre-carney-et-st-pierre-plamondon.php"
+    },
+    {
+     "date": "17 nov. 2026",
+     "text": "Legault appuie publiquement la cible péquiste de 200 000 à 250 000 résidents temporaires.",
+     "url": "https://www.ledevoir.com/politique/quebec/1025822/legault-appelle-partis-appuyer-parti-quebecois-immigration"
+    },
+    {
+     "date": "21 nov. 2026",
+     "text": "PEQ fermé depuis le 31 octobre, aucune date de réouverture; plan d’immigration promis avant les Fêtes.",
+     "url": "https://www.cbc.ca/news/canada/montreal/peq-program-application-windows-government-immigration-9.7424661"
+    },
+    {
+     "date": "23 nov. 2026",
+     "text": "Motion conservatrice aux Communes pour rejeter la hausse des résidents permanents; vote attendu dans la semaine.",
+     "url": "https://www.ledevoir.com/politique/canada/1027088/conservateurs-reclament-vote-cibles-federales-immigration-permanente"
+    },
+    {
+     "date": "24 nov. 2026",
+     "text": "Diab aux Communes : les 200 000 admissions ponctuelles sont un « maximum et non des cibles ».",
+     "url": "https://www.ledevoir.com/politique/canada/1027529/ottawa-assure-plan-residents-permanents-est-limite-200-000-admissions"
+    },
+    {
+     "date": "25 nov. 2026",
+     "text": "Motion conservatrice battue aux Communes; le Bloc l’a appuyée.",
+     "url": "https://www.noovo.info/nouvelles/politique/article/la-motion-visant-a-rejeter-le-plan-2027-2029-du-federal-en-immigration-est-rejetee/"
+    },
+    {
+     "date": "26 nov. 2026",
+     "text": "Diab, en comité, ne peut nommer les cibles du Québec; 61 % des permis PMI au Québec relèvent exclusivement d’Ottawa.",
+     "url": "https://www.ledevoir.com/politique/canada/1028225/ministre-federale-immigration-ignore-cibles-quebec"
+    },
+    {
+     "date": "30 nov. 2026",
+     "text": "Rapport Michaud (HEC) : −220 000 habitants d’ici 2030 avec les cibles du PQ; 60 % des temporaires sous compétence fédérale.",
+     "url": "https://www.lapresse.ca/actualites/2026-11-30/rapport-d-un-economiste-sur-l-immigration/le-quebec-pourrait-perdre-220-000-habitants-d-ici-2030-si-le-pq-atteint-ses-cibles.php"
+    },
+    {
+     "date": "2 déc. 2026",
+     "text": "Entreprises des régions inquiètes; Gentilcore maintient la cible de 35 000.",
+     "url": "https://ici.radio-canada.ca/article/info/2302935/immigration-cibles-pq-inquietude-mundial-chateau-laurier"
+    },
+    {
+     "date": "2 déc. 2026",
+     "text": "Discours d’ouverture : seuil d’environ 35 000 maintenu; appel à l’opposition sur la sélection des temporaires.",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-02/discours-d-ouverture-du-premier-ministre/un-etat-efficace-et-centre-sur-l-essentiel-promet-st-pierre-plamondon.php"
+    },
+    {
+     "date": "4 déc. 2026",
+     "text": "Annonce PEQ et cibles 2027 attendues la semaine prochaine; près de 10 000 exclus selon LQCNA.",
+     "url": "https://www.ledevoir.com/actualites/immigration/1030088/orphelins-peq-interpellent-gouvernement-pequiste"
+    },
+    {
+     "date": "4 déc. 2026",
+     "text": "Bilan PEQ : 18 472 demandes, jusqu’à 31 000 personnes; aucune décision sur une deuxième période.",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-04/programme-de-l-experience-quebecoise/la-ministre-gentilcore-reproche-a-la-caq-d-avoir-sous-estime-la-demande.php"
+    },
+    {
+     "date": "5 déc. 2026",
+     "text": "Manifestation des orphelins du PEQ devant le ministère, avec syndicats et élus.",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-05/immigration/plus-question-d-attendre-denoncent-des-elus-et-des-orphelins-du-peq.php"
+    },
+    {
+     "date": "7 déc. 2026",
+     "text": "Le Devoir : 35 000 = 0,38 % de la population, plus bas depuis 1991; PEQ et PSTQ suffiraient à remplir la cible.",
+     "url": "https://www.ledevoir.com/politique/quebec/1030841/vers-cibles-immigration-historiquement-basses"
+    },
+    {
+     "date": "9 déc. 2026",
+     "text": "Lightbound (lieutenant de Carney) : « dépolitiser » l’immigration; pénurie et grands projets fédéraux.",
+     "url": "https://www.lapresse.ca/actualites/politique/2026-12-09/immigration-au-quebec/un-debat-a-depolitiser-selon-joel-lightbound.php"
+    },
+    {
+     "date": "10 déc. 2026",
+     "text": "Gentilcore : « Il n’y aura pas de phase deux » du PEQ; plan 2027 reporté au 2 février.",
+     "url": "https://www.ledevoir.com/politique/quebec/1031678/il-y-aura-pas-phase-deux-peq-annonce-ministre-gentilcore"
+    },
+    {
+     "date": "11 déc. 2026",
+     "text": "Fin du PEQ : ≈ 10 000 personnes attendaient la phase 2; aucune invitation PSTQ depuis le 24 septembre.",
+     "url": "https://www.lapresse.ca/actualites/2026-12-11/fin-du-peq/qui-pourra-rester-au-quebec.php"
+    },
+    {
+     "date": "15 déc. 2026",
+     "text": "Mise en demeure contre Gentilcore pour le report du plan 2027.",
+     "url": "https://www.ledevoir.com/actualites/immigration/1032611/ministre-catherine-gentilcore-mise-demeure-avoir-reporte-plan-immigration"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Palestinian graduate students still not getting into Canada despite \"priority\" pledge",
+   "outlet": "PressProgress",
+   "url": "https://pressprogress.ca/palestinian-graduate-students-are-still-not-getting-into-canada-despite-federal-government-making-them-a-priority/"
+  },
+  {
+   "title": "Examen d’écriture : des profs peinent à expliquer la hausse du taux de réussite",
+   "outlet": "La Presse",
+   "url": "https://www.lapresse.ca/actualites/education/2026-12-22/examen-d-ecriture-du-ministere/des-profs-peinent-a-s-expliquer-la-hausse-du-taux-de-reussite.php"
+  },
+  {
+   "title": "« Le privilège de pouvoir être ordinaire »",
+   "outlet": "Le Devoir",
+   "url": "https://www.ledevoir.com/opinion/idees/1033760/privilege-pouvoir-etre-ordinaire"
+  },
+  {
+   "title": "Bill C-3's 1,095-day rule is still widely misunderstood",
+   "outlet": "CIC News",
+   "url": "https://www.cicnews.com/2026/12/what-families-get-wrong-the-biggest-misconceptions-about-bill-c-3s-physical-presence-requirement-1283702.html"
+  },
+  {
+   "title": "« À vouloir aller trop vite, le Canada se met à risque »",
+   "outlet": "La Presse",
+   "url": "https://www.lapresse.ca/dialogue/lettres-d-opinion/2026-12-21/loi-concernant-certaines-mesures-visant-a-renforcer-l-economie/a-vouloir-aller-trop-vite-le-canada-se-met-a-risque.php"
+  }
+ ]
+}
