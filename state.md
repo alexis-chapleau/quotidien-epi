@@ -1,8 +1,8 @@
 # Le Quotidien ÉPI — state
 
 ## Last issue
-- Number: 53
-- Date: 2026-12-31 (published around 6 h 20)
+- Number: 54
+- Date: 2027-01-01 (published around 6 h 20)
 
 ## Who holds which post (checked 2026-11-10; re-check when a name matters)
 - Quebec: Parti québécois minority government since the 5 October 2026 election (PQ 59 of 127, PLQ 40, PCQ 19, QS 9, CAQ 0). Premier Paul St-Pierre Plamondon, cabinet sworn in 21 October.
@@ -11,6 +11,14 @@
 - Ontario: Colleges and Universities: Nolan Quinn.
 
 ## Stories used (last 7 editions)
+
+### 2027-01-01 (No. 54; New Year's Day, 5 stories, 2 in English)
+- LEAD [superieur] Tuition cap 3 % for next year, intl flat fees cut by a third of planned hike (Info-Culture 30 Dec, readable with p.py) — https://info-culture.biz/2026/12/30/droits-de-scolarite-hausse-3-2/
+- FEATURED [ecoles, opinion] Landry letter on états généraux (La Presse 31 Dec) — https://www.lapresse.ca/dialogue/lettres-d-opinion/2026-12-31/etats-generaux-sur-l-education/ayons-le-courage-d-evaluer-avant-de-reformer.php
+- FEATURED [immqc, opinion] Francine Laplante (Marraine étoilée) letter (Le Devoir 30 Dec) — https://www.ledevoir.com/opinion/idees/1035638/enfant-fragilise-est-enfant-point-c-est-tout
+- FEATURED [provinces, EN] N.W.T. first 2027 draw 20 Jan (CIC 31 Dec) — https://www.cicnews.com/2026/12/northwest-territories-immigration-announces-first-selection-round-of-2027-1284030.html
+- [immca, EN] Manitoba policy in effect 31 Dec (CIC 31 Dec) — https://www.cicnews.com/2026/12/canada-to-provide-work-permits-to-new-cohort-of-manitoba-workers-with-expired-or-expiring-status-1284070.html
+- Quote: donor cited by Laplante. Number: 3 %.
 
 ### 2026-12-31 (No. 53; 5 stories, 3 in English)
 - LEAD [etudiants] Quebec 2027 study-permit quota 93,069 (Immigrant Québec 30 Dec) — https://immigrantquebec.com/fr/actualites/le-quebec-conserve-son-quota-de-demandes-de-permis-detudes-en-2027/
@@ -468,6 +476,7 @@
 - 1 March 2027: proposed TFW changes (15 % cap) if provinces agree. Early 2027: États généraux sur l'éducation; Ontario's new approval process for private colleges.
 
 ## Notes for next run
+- 2 Jan run: Dawson family removal (31 Dec) — no follow-up found on 1 Jan; check. Le Devoir editorial series: parts 1-3 done (29-31 Dec). Gazette no 53 expected 6 Jan.
 - 1 Jan run: Holiday; MII fee increase takes effect today. Le Devoir series has 3 of 6 parts done. KelownaNow 403 (the 300-students story still unread). Check Dawson family follow-up.
 - 31 Dec run: Le Devoir « L’école à l’examen » editorial series (6 parts) continues; 31 Dec = Dawson family removal date, check follow-up. Next Gazette no 53 (2653-F.pdf) expected 6 Jan. « 300 international students face deportation » (B.C./Ont.) still unread (NCM 403; Spec URL not found).
 - 30 Dec run: Gazette officielle no 52 due today (2652-F.pdf). New Canadian Media (403), ontariopost.ca and transportroutier.ca (403) not readable; « 300 international students face deportation » (B.C./Ont. college shutdown) still to find elsewhere. CIC feed: https://www.cicnews.com/feed lists latest URLs.
