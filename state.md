@@ -1,8 +1,8 @@
 # Le Quotidien ÉPI — state
 
 ## Last issue
-- Number: 54
-- Date: 2027-01-01 (published around 6 h 20)
+- Number: 55
+- Date: 2027-01-02 (published around 6 h 20)
 
 ## Who holds which post (checked 2026-11-10; re-check when a name matters)
 - Quebec: Parti québécois minority government since the 5 October 2026 election (PQ 59 of 127, PLQ 40, PCQ 19, QS 9, CAQ 0). Premier Paul St-Pierre Plamondon, cabinet sworn in 21 October.
@@ -11,6 +11,14 @@
 - Ontario: Colleges and Universities: Nolan Quinn.
 
 ## Stories used (last 7 editions)
+
+### 2027-01-02 (No. 55; 5 stories, 3 in English)
+- LEAD [immqc, opinion] La Presse « D'une crise politique à l'autre » (2027 outlook: plan 2 Feb, 35 000, états généraux, private-school funding) — https://www.lapresse.ca/actualites/chroniques/2027-01-02/ce-que-nous-reserve-2027/d-une-crise-politique-a-l-autre.php
+- FEATURED [superieur] Cégep de Thetford / Alliance Expertise Minière West Africa (Courrier Frontenac 1 Jan) — https://www.courrierfrontenac.qc.ca/actualites/le-cegep-de-thetford-developpe-des-partenariats-pour-la-formation-miniere-en-afrique-de-louest/
+- FEATURED [etudiants, EN] U.S. 20% NCAA foreign-athlete cap (Global News 31 Dec) — https://globalnews.ca/news/12204709/ncaa-foreign-student-athlete-cap-canada/
+- FEATURED [immca, EN] RCIP permanent from 1 Jan (CIC 1 Jan) — https://www.cicnews.com/2027/01/canada-opens-permanent-rural-immigration-program-0184053.html
+- [immca, EN] IRCC family-tree advice for descent claims (CIC 1 Jan) — https://www.cicnews.com/2027/01/ircc-tells-lawyers-a-family-tree-can-be-very-helpful-in-citizenship-by-descent-claims-0184089.html
+- Quote: La Presse column. Number: 35 000.
 
 ### 2027-01-01 (No. 54; New Year's Day, 5 stories, 2 in English)
 - LEAD [superieur] Tuition cap 3 % for next year, intl flat fees cut by a third of planned hike (Info-Culture 30 Dec, readable with p.py) — https://info-culture.biz/2026/12/30/droits-de-scolarite-hausse-3-2/
@@ -476,6 +484,7 @@
 - 1 March 2027: proposed TFW changes (15 % cap) if provinces agree. Early 2027: États généraux sur l'éducation; Ontario's new approval process for private colleges.
 
 ## Notes for next run
+- 3 Jan run: Education minister is Joël Arseneau (Éducation nationale) and immigration minister Catherine Gentilcore (also vice-première ministre), per La Presse 2 Jan. La Presse chronique author not extractable from HTML.
 - 2 Jan run: Dawson family removal (31 Dec) — no follow-up found on 1 Jan; check. Le Devoir editorial series: parts 1-3 done (29-31 Dec). Gazette no 53 expected 6 Jan.
 - 1 Jan run: Holiday; MII fee increase takes effect today. Le Devoir series has 3 of 6 parts done. KelownaNow 403 (the 300-students story still unread). Check Dawson family follow-up.
 - 31 Dec run: Le Devoir « L’école à l’examen » editorial series (6 parts) continues; 31 Dec = Dawson family removal date, check follow-up. Next Gazette no 53 (2653-F.pdf) expected 6 Jan. « 300 international students face deportation » (B.C./Ont.) still unread (NCM 403; Spec URL not found).
